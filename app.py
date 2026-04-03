@@ -194,15 +194,6 @@ HTML_TEMPLATE = """
         </table>
     </div>
 
-    <!-- ── API Docs ── -->
-    <div class="api-section">
-        <h2>📡 REST API Endpoints</h2>
-        <div class="endpoint"><span class="method get">GET</span> /movies — List all movies</div>
-        <div class="endpoint"><span class="method post">POST</span> /movies — Add a movie (JSON body)</div>
-        <div class="endpoint"><span class="method get">GET</span> /movies/&lt;id&gt; — Get one movie</div>
-        <div class="endpoint"><span class="method put">PUT</span> /movies/&lt;id&gt; — Update a movie (JSON body)</div>
-        <div class="endpoint"><span class="method delete">DELETE</span> /movies/&lt;id&gt; — Delete a movie</div>
-    </div>
 
 </div>
 
