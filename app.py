@@ -121,16 +121,6 @@ HTML_TEMPLATE = """
         .toast.show { transform: translateY(0); }
         .toast.error { background: #e74c3c; }
 
-        /* ── API docs ── */
-        .api-section { margin-top: 40px; background: #1a1a2e; border-radius: 14px;
-                       padding: 24px; border: 1px solid #2a2a3e; }
-        .api-section h2 { color: #f39c12; margin-bottom: 16px; }
-        .endpoint { background: #0f0f1a; padding: 10px 14px; border-radius: 8px;
-                    margin-bottom: 8px; font-family: monospace; font-size: 13px;
-                    display: flex; align-items: center; gap: 12px; }
-        .method { font-weight: bold; min-width: 60px; }
-        .get { color: #2ecc71; } .post { color: #3498db; }
-        .put { color: #f39c12; } .delete { color: #e74c3c; }
 
         @media(max-width: 768px) {
             .form-grid { grid-template-columns: 1fr; }
